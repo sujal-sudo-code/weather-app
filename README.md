@@ -75,13 +75,6 @@ npx http-server
    - Wind speed
    - Appropriate weather icon
 
-## API Information
-
-This application uses the **OpenWeatherMap API**
-
-- **API Key:** `d48036e9a69fa4edbd5977f40860c8a9`
-- **Endpoint:** `https://api.openweathermap.org/data/2.5/weather`
-- **Units:** Metric (Celsius, km/hr)
 
 ## Weather Conditions Supported
 
@@ -98,53 +91,5 @@ The app provides instant weather data as soon as you search for a city. The sear
 
 ### Error Handling
 If an invalid city name is entered, the app displays a helpful error message: "Invalid city name"
-
-### Visual Feedback
-- Weather icons change based on current conditions
-- Temperature, humidity, and wind speed are clearly displayed
-- Responsive layout adapts to different screen sizes
-
-## Browser Compatibility
-
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-
-## Future Enhancements
-
-- [ ] 5-day weather forecast
-- [ ] Multiple unit options (Fahrenheit, mph)
-- [ ] Geolocation support
-- [ ] Saved favorite cities
-- [ ] Weather alerts
-- [ ] Dark mode theme
-- [ ] Local storage for search history
-
-## Known Issues
-
-- API key is exposed in the client-side code (for development only)
-- Limited to 60 API calls per minute
-
-## Security Note
-
-For production deployment, the API key should be:
-- Moved to a backend server
-- Protected with environment variables
-- Managed through a secure API gateway
-
-## License
-
-This project is open source and available under the MIT License.
-
-## Author
-
-Created as a learning project for weather API integration and JavaScript fundamentals.
-
-## Support
-
-For issues or suggestions, please open an issue on the repository.
-
----
 
 **Happy Weather Checking!** ⛅
